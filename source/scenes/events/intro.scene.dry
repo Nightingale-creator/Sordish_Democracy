@@ -5,9 +5,6 @@ new-page: true
 max-visits: 1
 tags: event
 
-//on-arrival: {! colourList[0].style = "color: #D5AC27; font-weight: bold;" !}
-
-
 = Blah
 
 continue 
