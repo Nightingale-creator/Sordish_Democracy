@@ -33,17 +33,17 @@ What should our foreign policy priority be?
 title: Improve our relations with the Democratic Lespia and by extension the ATO.
 on-arrival: west_relation += 2; reparations_negotiation += 1
 
-The key to survival in Merkopa is joining a bloc for protection against Rumburg. We are taking steps towards that goal. [? if young_plan_seen == 0 : This is difficult to do when France is occupying a major portion of Germany's territory, but we are working on that part. ?]
+The key to survival in Merkopa is joining a bloc for protection against Rumburg. We are taking steps towards that goal.
 
 @improve_east
 title: Improve our relations with our Brotherly neighbor Agnolia.
 on-arrival: east_relation += 2;
 
-We also aim to improve relations with our eastern neighbors, Poland and Czechoslovakia, who are righfully terrified of German aggression. Hopefully we can convince them of our peaceful intentions.
+We aim to improve relations with our most democratic neighbor, Agnolia.
 
 @improve_soviet
 title: Improve our relations Valgsland and the CSP.
-subtitle: We could also broach the question of the KPD...
+subtitle: We could also broach the question of the CPS...
 
 The Soviet Union also suffered from the international order created by the Treaty of Versailles; they have been participating in our secret rearmament program. The Treaty of Rapallo in 1922 affirmed our friendly relations.
 

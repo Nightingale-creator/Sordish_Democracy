@@ -54,7 +54,7 @@ go-to: constitute_menu
 
 @minister
 view-if: minister_reform <= 0
-on-arrival: threshold_reform = 1; reform_number += 1;
+on-arrival: minister_reform = 1; reform_number += 1;
 go-to: constitute_menu
 
 @nominister
@@ -97,6 +97,6 @@ go-to: constitute_menu
 go-to: constitute
 
 @end_amendments
-on-departure: lib_dissent += 15 if reforms_number >= 4; socdem_dissent += 15 if reforms_number >= 4; cap_dissent += 15 if reforms_number >= 4; usp_relation -= 10 if moh_reform = 1; veto_reform = 1; judge_reform = 1; reform_number += 2
+on-departure: lib_dissent += 15 if reforms_number >= 4; socdem_dissent += 15 if reforms_number >= 3; cap_dissent += 15 if reforms_number >= 4; usp_relation -= 10 if moh_reform = 1; veto_reform = 1; judge_reform = 1; reform_number += 2
 
-We have finalized the draft for our constitution. [? if reform_number >= 4: Our party delegates are upset at our watered down reforms ?] [? if moh_reform = 1 : Many USP MPs are not willing to vote to remove the Member of Honor title. ?]
+We have finalized the draft for our constitution. [? if reform_number >= 3: Our party delegates are upset at our watered down reforms ?] [? if moh_reform = 1 : Many USP MPs are not willing to vote to remove the Member of Honor title. ?]
