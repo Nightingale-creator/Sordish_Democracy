@@ -159,16 +159,16 @@ const colourList = [{
 },
                     {
             word: "ATO",
-        style: "color: #69A2BE; font-weight: bold;",
+        style: "color: #0077c9; font-weight: bold;",
 },
                     {
     word: "CSP",
-        style: "color: #8B0000; font-weight: bold;",
+        style: "color: #af2020; font-weight: bold;",
     },
                                  
                     {
     word: "Gelsland",
-        style: "color: #8B0000; font-weight: bold;",
+        style: "color: #efb98b; font-weight: bold;",
     },
                     
 {
@@ -177,11 +177,11 @@ const colourList = [{
 },
                     {
     word: "Arcasia",
-        style: "color: #D5AC27; font-weight: bold;",
+        style: "color: #012244; font-weight: bold;",
     },
 {
         word: "Contana",
-        style: "color: #954B00; font-weight: bold;",
+        style: "color: #b60000; font-weight: bold;",
 },
 
                     { 
@@ -190,51 +190,51 @@ const colourList = [{
 },
                     {
     word: "Wehlen",
-        style: "color: #8B0000; font-weight: bold;",
+        style: "color: #c9c3ae; font-weight: bold;",
     },
                                  
                     {
     word: "Lespia",
-        style: "color: #8B0000; font-weight: bold;",
+        style: "color: #f0c82b; font-weight: bold;",
     },
                     
 {
         word: "Valgsland",
-        style: "color: #811aa3; font-weight: bold;",
+        style: "color: #ed0305; font-weight: bold;",
 },
                     {
     word: "Rumburg",
-        style: "color: #D5AC27; font-weight: bold;",
+        style: "color: #bdc2b0; font-weight: bold;",
     },
 {
         word: "Rizia",
-        style: "color: #954B00; font-weight: bold;",
+        style: "color: #cfe3d7; font-weight: bold;",
 },
 
                     {   word: "Sordland",
-        style: "color: #69A2BE; font-weight: bold;",
+        style: "color: #811aa3; font-weight: bold;",
 },
                     {
     word: "Gruni",
-        style: "color: #8B0000; font-weight: bold;",
+        style: "color: #bdcab9; font-weight: bold;",
     },
                                  
                     {
     word: "Lorren",
-        style: "color: #8B0000; font-weight: bold;",
+        style: "color: #b6cb42; font-weight: bold;",
     },
                     
 {
         word: "Nargis",
-        style: "color: #811aa3; font-weight: bold;",
+        style: "color: #f7c564; font-weight: bold;",
 },
                     {
     word: "Agnland",
-        style: "color: #D5AC27; font-weight: bold;",
+        style: "color: #aac59a; font-weight: bold;",
     },
 {
         word: "Bergia",
-        style: "color: #954B00; font-weight: bold;",
+        style: "color: #b88a73; font-weight: bold;",
 },
 ];
         
