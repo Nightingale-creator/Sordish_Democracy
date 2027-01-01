@@ -212,7 +212,7 @@ const colourList = [{
 },
 
                     {   word: "Sordland",
-        style: "color: #811aa3; font-weight: bold;",
+        style: "color: #941a4d; font-weight: bold;",
 },
                     {
     word: "Gruni",
