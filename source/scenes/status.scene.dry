@@ -222,25 +222,22 @@ setTimeout(function() {
     var width = document.getElementById('qualities').offsetWidth - 20;
     var height = Math.round(width / 2);
 
-    el1.setAttribute('width', width);
-    el1.setAttribute('height', height);
-    el2.setAttribute('width', width);
-    el2.setAttribute('height', height);
+    function draw(el, data) {
+        el.setAttribute('width', width);
+        el.setAttribute('height', height);
 
-    var parliament = d3.parliament();
-    parliament.width(width).height(height).innerRadiusCoef(0.4);
-    parliament.enter.fromCenter(true).smallToBig(true);
-    parliament.exit.toCenter(false).bigToSmall(true);
-    d3.select('#reichstagstatus').datum(window._reichstagData).call(parliament);
+        var chart = d3.parliament();
+        chart.width(width).innerRadiusCoef(0.4);
+        chart.enter.fromCenter(false).smallToBig(false);
+        chart.update.animate(false);
+        chart.exit.toCenter(false).bigToSmall(false);
+        d3.select(el).datum(data).call(chart);
+    }
 
-    var parliament2 = d3.parliament();
-    parliament2.width(width).height(height).innerRadiusCoef(0.4);
-    parliament2.enter.fromCenter(true).smallToBig(true);
-    parliament2.exit.toCenter(false).bigToSmall(true);
-    d3.select('#membershipstatus').datum(window._memberData).call(parliament2);
+    draw(el1, window._reichstagData);
+    draw(el2, window._memberData);
 }, 150);
 !}
-
 = Constitutional Bodies
 
 <div style="display: flex;gap: 5px;margin-bottom: 5px;margin-left: -3px;">[? if pres_party == "PFJP" and z_party_leader == "Kronas": <img src="img/kronas.jpeg" style="width: 40%; height: 200px;"> ?] [? if pres_party == "PFJP" and z_party_leader == "Suheil": <img src="img/PfülfAntonie.jpg" style="width: 40%; height: 200px;"> ?][? if pres_party == "PFJP" and z_party_leader = "Ricter": <img src="img/ricter.jpg" style="width: 40%; height: 200px;"> ?]</div>
