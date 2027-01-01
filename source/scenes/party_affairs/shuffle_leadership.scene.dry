@@ -34,22 +34,22 @@ tags: remove_advisor
 
 
 @remove_hilferding
-title: Remove Kroos
+title: Remove Random Lib
 view-if: hilferding_advisor = 1
 on-arrival: hilferding_advisor = 0; lib_dissent += 5; n_advisors -= 1
 tags: remove_advisor
 go-to: rm_main
 
-Kroos has been removed as an advisor. The Liberal faction disapproves.
+random lib has been removed as an advisor. The Liberal faction disapproves.
 
 @remove_wels
-title: Remove Wels
+title: Remove Kroos
 view-if: wels_advisor = 1
 tags: remove_advisor
-on-arrival: wels_advisor = 0; center_dissent += 5; n_advisors -= 1
+on-arrival: wels_advisor = 0; lib_dissent += 5; n_advisors -= 1
 go-to: rm_main
 
-Wels has been removed as an advisor. The Centrist faction disapproves.
+Kroos has been removed as an advisor. The Centrist faction disapproves.
 
 @remove_muller
 title: Remove Müller
@@ -65,7 +65,7 @@ Müller has been removed as an advisor. The Centrist faction disapproves.
 title: Remove Kronas
 view-if: breitscheid_advisor = 1
 tags: remove_advisor
-on-arrival: breitscheid_advisor = 0; center_dissent += 5; n_advisors -= 1
+on-arrival: breitscheid_advisor = 0; lib_dissent += 5; n_advisors -= 1
 go-to: rm_main
 
 Kronas has been removed as an advisor. The Liberal faction disapproves.
@@ -92,13 +92,13 @@ go-to: rm_main
 Braun has been removed as an advisor. The Reformist faction disapproves.
 
 @remove_juchacz
-title: Remove Juchacz
+title: Remove Suheil
 view-if: juchacz_advisor = 1
 tags: remove_advisor
-on-arrival: juchacz_advisor = 0; reformist_dissent += 5; n_advisors -= 1
+on-arrival: juchacz_advisor = 0; socdem_dissent += 5; n_advisors -= 1
 go-to: rm_main
 
-Juchacz has been removed as an advisor. The Reformist faction disapproves.
+Suheil has been removed as an advisor. The Reformist faction disapproves.
 
 @remove_pfulf
 title: Remove Pfülf
@@ -152,13 +152,13 @@ Woytinsky has been removed as an advisor. The Labor faction disapproves.
 # left
 
 @remove_levi
-title: Remove Levi
+title: Remove Ricter
 view-if: levi_advisor = 1
 tags: remove_advisor
-on-arrival: levi_advisor = 0; left_dissent += 5; n_advisors -= 1
+on-arrival: levi_advisor = 0; cap_dissent += 5; n_advisors -= 1
 go-to: rm_main
 
-Levi has been removed as an advisor. The Leftist faction disapproves.
+Ricter has been removed as an advisor. The Leftist faction disapproves.
 
 @remove_sender
 title: Remove Sender
